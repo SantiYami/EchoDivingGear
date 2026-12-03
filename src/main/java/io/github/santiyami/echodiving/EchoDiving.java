@@ -2,6 +2,8 @@ package io.github.santiyami.echodiving;
 
 import com.mojang.logging.LogUtils;
 import com.simibubi.create.AllBlockEntityTypes;
+import com.simibubi.create.AllDataComponents;
+import com.simibubi.create.content.equipment.armor.BacktankUtil;
 import com.simibubi.create.api.stress.BlockStressValues;
 import com.simibubi.create.content.equipment.armor.BacktankBlock;
 import com.simibubi.create.content.equipment.armor.BacktankItem;
@@ -17,6 +19,7 @@ import net.minecraft.world.item.ArmorMaterial;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
@@ -105,7 +108,11 @@ public class EchoDiving {
     private static void addToCreativeTabs(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.COMBAT || event.getTabKey().equals(DEEP_DARK_TAB)) {
             event.accept(ECHO_DIVING_HELMET.get());
-            event.accept(ECHO_BACKTANK.get());
+            // Full of air, like Create's own backtanks in its creative tab. Crafted ones keep the air of the
+            // netherite backtank they were upgraded from.
+            ItemStack fullTank = new ItemStack(ECHO_BACKTANK.get());
+            fullTank.set(AllDataComponents.BACKTANK_AIR, BacktankUtil.maxAirWithoutEnchants());
+            event.accept(fullTank);
             event.accept(ECHO_DIVING_BOOTS.get());
         }
     }
