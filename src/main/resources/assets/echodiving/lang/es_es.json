@@ -1,6 +1,4 @@
 {
-  "tooltip.echodiving.full_set": "Con el set completo:",
-  "tooltip.echodiving.infinite": "(infinito)",
   "item.echodiving.echo_diving_helmet": "Casco de buceo de eco",
   "item.echodiving.echo_diving_helmet.tooltip.summary": "Mejora de _eco_ del _casco de buceo de netherita_. Cuenta como _casco de eco_ para el bono de set completo.",
   "item.echodiving.echo_diving_helmet.tooltip.condition1": "Al llevarlo puesto (set completo)",
@@ -16,5 +14,11 @@
   "item.echodiving.echo_diving_boots": "Botas de buceo de eco",
   "item.echodiving.echo_diving_boots.tooltip.summary": "Mejora de _eco_ de las _botas de buceo de netherita_. Cuentan como _botas de eco_ para el bono de set completo.",
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Al llevarlas puestas",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Quien las lleva _se hunde_ más _rápido_ en líquidos y puede _caminar_ y _saltar_ bajo el agua. Además, las _cintas mecánicas_ no le afectan."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Quien las lleva _se hunde_ más _rápido_ en líquidos y puede _caminar_ y _saltar_ bajo el agua. Además, las _cintas mecánicas_ no le afectan.",
+  "item.echodiving.echo_diving_helmet.tooltip.condition2": "Set de eco completo",
+  "item.echodiving.echo_diving_helmet.tooltip.behaviour2": "Con _pantalones de eco_ y piezas de eco en el resto de ranuras, da _Resistencia_ y _Fuerza_ (infinito).",
+  "item.echodiving.echo_backtank.tooltip.condition3": "Set de eco completo",
+  "item.echodiving.echo_backtank.tooltip.behaviour3": "Con _pantalones de eco_ y piezas de eco en el resto de ranuras, da _Resistencia_ y _Fuerza_ (infinito).",
+  "item.echodiving.echo_diving_boots.tooltip.condition2": "Set de eco completo",
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Con _pantalones de eco_ y piezas de eco en el resto de ranuras, da _Resistencia_ y _Fuerza_ (infinito)."
 }

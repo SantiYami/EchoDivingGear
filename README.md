@@ -48,7 +48,7 @@ They keep the air, enchantments and name of the piece you upgrade.
 
 Create's netherite diving set has no diving leggings: you wear regular netherite leggings. The Echo set follows the same rule:
 
-**Echo Diving Helmet + Echo Backtank + Echo Leggings + Echo Diving Boots** → Resistance and Strength, the same as Deep Dark's full Echo set. You can also mix them with Deep Dark's helmet, chestplate or boots. The three diving pieces show the bonus in their tooltip, like Deep Dark's armor does.
+**Echo Diving Helmet + Echo Backtank + Echo Leggings + Echo Diving Boots** → Resistance and Strength, the same as Deep Dark's full Echo set. You can also mix them with Deep Dark's helmet, chestplate or boots. The three diving pieces describe the bonus in their tooltip summary (hold Shift).
 
 The level follows Deep Dark's `strong_armor` option: **II** by default, **I** if it's off. The same four pieces also give Create's lava immunity, because they are fire resistant.
 

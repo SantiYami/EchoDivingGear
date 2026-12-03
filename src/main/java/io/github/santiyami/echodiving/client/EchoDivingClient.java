@@ -4,17 +4,6 @@ import com.simibubi.create.foundation.item.ItemDescription;
 import com.simibubi.create.foundation.item.TooltipModifier;
 import dev.engine_room.flywheel.lib.model.baked.PartialModel;
 import io.github.santiyami.echodiving.EchoDiving;
-import io.github.santiyami.echodiving.EchoSetBonus;
-import net.minecraft.ChatFormatting;
-import net.minecraft.core.Holder;
-import net.minecraft.network.chat.Component;
-import net.minecraft.network.chat.MutableComponent;
-import net.minecraft.world.effect.MobEffect;
-import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.item.ItemStack;
-import net.neoforged.bus.api.EventPriority;
-import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
-import java.util.List;
 import net.createmod.catnip.lang.FontHelper;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.PlayerModel;
@@ -50,31 +39,6 @@ public final class EchoDivingClient {
         modBus.addListener(EchoTexturePack::register);
         NeoForge.EVENT_BUS.addListener(EchoDivingClient::clientTick);
         NeoForge.EVENT_BUS.addListener(EchoDivingClient::renderArm);
-        NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, EchoDivingClient::fullSetTooltip);
-    }
-
-    /** The same "With full set on" lines Deep Dark shows on its Echo armor, right under the item name. */
-    private static void fullSetTooltip(ItemTooltipEvent event) {
-        ItemStack stack = event.getItemStack();
-        if (!stack.is(EchoDiving.ECHO_DIVING_HELMET) && !stack.is(EchoDiving.ECHO_BACKTANK) && !stack.is(EchoDiving.ECHO_DIVING_BOOTS)) {
-            return;
-        }
-        int amplifier = EchoSetBonus.amplifier();
-        List<Component> tooltip = event.getToolTip();
-        tooltip.addAll(Math.min(1, tooltip.size()), List.of(
-                Component.translatable("tooltip.echodiving.full_set").withStyle(ChatFormatting.GRAY),
-                effectLine(MobEffects.DAMAGE_RESISTANCE, amplifier),
-                effectLine(MobEffects.DAMAGE_BOOST, amplifier)));
-    }
-
-    private static Component effectLine(Holder<MobEffect> effect, int amplifier) {
-        MutableComponent name = Component.translatable(effect.value().getDescriptionId());
-        if (amplifier > 0) {
-            name.append(" ").append(Component.translatable("potion.potency." + amplifier));
-        }
-        return Component.literal("- ").withStyle(ChatFormatting.GRAY)
-                .append(name.withStyle(ChatFormatting.GREEN))
-                .append(Component.literal(" ").append(Component.translatable("tooltip.echodiving.infinite")).withStyle(ChatFormatting.GRAY));
     }
 
     /** Create-style tooltips (hold Shift) from the item.echodiving.*.tooltip.* lang keys. */
