@@ -1,0 +1,8 @@
+{
+  "parent": "create:block/netherite_backtank/block_shaft_input",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "0": "echodiving:block/echo_backtank",
+    "particle": "echodiving:block/echo_backtank"
+  }
+}

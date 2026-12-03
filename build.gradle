@@ -1,0 +1,52 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = mod_version
+group = 'io.github.santiyami'
+base { archivesName = 'echodiving-neoforge-1.21.1' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven { url = 'https://maven.createmod.net' }          // Create, Flywheel, Ponder
+    maven { url = 'https://mvn.devos.one/snapshots' }      // Registrate
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+    }
+    mods {
+        echodiving { sourceSet sourceSets.main }
+    }
+}
+
+dependencies {
+    compileOnly "com.simibubi.create:create-1.21.1:${create_version}:slim"
+    compileOnly "dev.engine-room.flywheel:flywheel-neoforge-api-1.21.1:${flywheel_version}"
+    compileOnly "net.createmod.ponder:ponder-neoforge:${ponder_version}"
+    compileOnly "com.tterrag.registrate:Registrate:${registrate_version}"
+    compileOnly "maven.modrinth:create-deep-dark:${deep_dark_version_id}"
+
+    // Test against real mod jars: ./gradlew runClient -PextraMods=<folder with Create and Create: Deep Dark>
+    if (project.hasProperty('extraMods')) {
+        runtimeOnly fileTree(dir: project.property('extraMods'), include: '*.jar')
+    }
+}
+
+jar {
+    manifest { attributes('Implementation-Version': project.version) }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

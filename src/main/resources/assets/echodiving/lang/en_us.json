@@ -1,0 +1,20 @@
+{
+  "item.echodiving.echo_diving_helmet": "Echo Diving Helmet",
+  "item.echodiving.echo_diving_helmet.tooltip.summary": "An _Echo_ upgrade of the _Netherite Diving Helmet_. Counts as an _Echo Helmet_ for the full set bonus.",
+  "item.echodiving.echo_diving_helmet.tooltip.condition1": "When Worn (Full set)",
+  "item.echodiving.echo_diving_helmet.tooltip.behaviour1": "Provides immunity to _Fire_ and _Lava_, slowly draining _Air Pressure_ from the Backtank. Also grants _improved vision_ in Lava.",
+  "item.echodiving.echo_diving_helmet.tooltip.condition2": "Full Echo set",
+  "item.echodiving.echo_diving_helmet.tooltip.behaviour2": "With _Echo Leggings_ and Echo pieces in every other slot, grants _Resistance_ and _Strength_.",
+  "item.echodiving.echo_backtank": "Echo Backtank",
+  "block.echodiving.echo_backtank": "Echo Backtank",
+  "item.echodiving.echo_backtank_placeable": "Echo Backtank Placeable",
+  "item.echodiving.echo_backtank.tooltip.summary": "An _Echo_ upgrade of the _Netherite Backtank_. Counts as an _Echo Chestplate_ for the full set bonus.",
+  "item.echodiving.echo_backtank.tooltip.condition1": "When Worn",
+  "item.echodiving.echo_backtank.tooltip.behaviour1": "Provides _Pressurized_ _Air_ to Equipment that requires it.",
+  "item.echodiving.echo_backtank.tooltip.condition2": "When placed, Powered by Kinetics",
+  "item.echodiving.echo_backtank.tooltip.behaviour2": "_Collects_ _Pressurized_ _Air_ at a rate depending on the Rotational Speed.",
+  "item.echodiving.echo_diving_boots": "Echo Diving Boots",
+  "item.echodiving.echo_diving_boots.tooltip.summary": "An _Echo_ upgrade of the _Netherite Diving Boots_. Counts as _Echo Boots_ for the full set bonus.",
+  "item.echodiving.echo_diving_boots.tooltip.condition1": "When Worn",
+  "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Wielder _descends_ more _quickly_ in liquids. Grants the ability to _walk_ and _jump_ underwater. Wielder also is no longer affected by _Mechanical_ _Belts_."
+}

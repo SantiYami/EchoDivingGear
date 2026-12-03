@@ -1,0 +1,7 @@
+{
+  "parent": "create:block/netherite_backtank/item",
+  "textures": {
+    "0": "echodiving:block/echo_backtank",
+    "particle": "echodiving:block/echo_backtank"
+  }
+}

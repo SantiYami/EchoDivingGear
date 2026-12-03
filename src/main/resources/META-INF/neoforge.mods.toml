@@ -1,0 +1,48 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/SantiYami/EchoDivingGear/issues"
+
+[[mods]]
+modId = "echodiving"
+version = "${file.jarVersion}"
+displayName = "Echo Diving Gear"
+displayURL = "https://github.com/SantiYami/EchoDivingGear"
+logoFile = "icon.png"
+authors = "SantiYami"
+credits = "Create by the Create team. Create: Deep Dark by robinfrt."
+description = '''
+Upgrade Create's netherite diving helmet, backtank and boots with Create: Deep Dark's Echo Ingot.
+They keep every diving ability, get the Echo armor stats, and count toward the Echo full set bonus.
+'''
+
+[[mixins]]
+config = "echodiving.mixins.json"
+
+[[dependencies.echodiving]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.219,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.echodiving]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.echodiving]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.10,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.echodiving]]
+modId = "create_deep_dark"
+type = "required"
+versionRange = "[3.0,)"
+ordering = "AFTER"
+side = "BOTH"

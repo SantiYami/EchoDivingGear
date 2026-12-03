@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "create_deep_dark:echo_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "create:netherite_backtank"
+  },
+  "addition": {
+    "item": "create_deep_dark:echo_ingot"
+  },
+  "result": {
+    "id": "echodiving:echo_backtank",
+    "count": 1
+  }
+}
