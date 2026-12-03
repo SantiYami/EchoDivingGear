@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "create_deep_dark:echo_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "create_deep_dark:echo_armor_boots"
+  },
+  "addition": {
+    "item": "create:copper_diving_boots"
+  },
+  "result": {
+    "id": "echodiving:echo_diving_boots",
+    "count": 1
+  }
+}

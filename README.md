@@ -44,6 +44,12 @@ All three are made on a **smithing table**, the same way Deep Dark upgrades neth
 
 They keep the air, enchantments and name of the piece you upgrade.
 
+Already have Deep Dark's Echo armor? Like Create does for netherite, you can turn it into diving gear instead:
+
+> Echo Upgrade Smithing Template + Echo armor piece + copper diving piece
+
+This route costs more (the Echo armor piece already used an Echo template and an Echo Ingot), so it's a conversion, not a shortcut. The result keeps the enchantments and name of the Echo armor piece, and the backtank starts empty.
+
 <p align="center"><img src="docs/recipe.png" width="420" alt="JEI: Echo Upgrade Smithing Template + Netherite Diving Helmet + Echo Ingot gives the Echo Diving Helmet"></p>
 
 ### 🪡 Armor trims
@@ -122,7 +128,7 @@ It adds new items, so it goes on **both the client and the server**.
 
 **Echo Diving Gear** mejora el equipo de buceo de netherita de [Create](https://github.com/Creators-of-Create/Create) con el lingote de eco de [Create: Deep Dark](https://www.curseforge.com/minecraft/mc-mods/create-deep-dark), en NeoForge 1.21.1.
 
-**Qué añade:** casco de buceo, tanque y botas de buceo de eco. Se hacen en la **mesa de herrería**, igual que la armadura de eco: plantilla de mejora de eco + pieza de buceo de netherita + lingote de eco. Conservan todo lo de Create (respirar bajo el agua, inmunidad a la lava, aire presurizado, botas pesadas) y tienen las estadísticas de la armadura de eco.
+**Qué añade:** casco de buceo, tanque y botas de buceo de eco. Se hacen en la **mesa de herrería**, igual que la armadura de eco: plantilla de mejora de eco + pieza de buceo de netherita + lingote de eco. Si ya tienes la armadura de eco de Deep Dark, también puedes convertirla, como hace Create con la netherita: plantilla de mejora de eco + pieza de armadura de eco + pieza de buceo de cobre (es más cara, así que es una conversión y no un atajo). Conservan todo lo de Create (respirar bajo el agua, inmunidad a la lava, aire presurizado, botas pesadas) y tienen las estadísticas de la armadura de eco.
 
 **Bono de set:** igual que con la netherita, que tampoco tiene pantalones de buceo. *Casco de buceo de eco + tanque de eco + pantalones de eco + botas de buceo de eco* dan **Resistencia y Fuerza**, como el set de eco completo de Deep Dark. También se pueden mezclar con el casco, la pechera o las botas de eco normales. El nivel sigue la opción `strong_armor` de Deep Dark (II por defecto).
 
