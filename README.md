@@ -89,6 +89,8 @@ These textures are **built when the game loads**, from the Create textures alrea
 
 It adds new items, so it goes on **both the client and the server**.
 
+🌍 Translated into English, Spanish, Portuguese (Brazil and Portugal), French, Italian, Catalan, Romanian, German, Polish, Russian, Ukrainian, Chinese (Simplified and Traditional), Japanese and Korean, using Create's and Minecraft's own terms in each language.
+
 > [!NOTE]
 > Tested in a dev client and server with **Create 6.0.10**, **Create: Deep Dark 3.0.2** and **NeoForge 21.1.266**: recipes, the full set bonus, Create's lava immunity, the placed backtank, the textures and the glass visor on players, mobs and armor stands, armor trims, JEI, the first-person sleeve and the tooltips. Screenshots are from that dev client.
 
@@ -134,7 +136,7 @@ It adds new items, so it goes on **both the client and the server**.
 
 **Trims:** aceptan trims de armadura en la mesa de herrería y se ven en los íconos y puestos, también en el tanque.
 
-**Instalación:** pon el jar en `mods`. Añade items nuevos, así que va **en el cliente y en el servidor**. Necesita Create 6.0.10+ y Create: Deep Dark 3.0+.
+**Instalación:** pon el jar en `mods`. Añade items nuevos, así que va **en el cliente y en el servidor**. Necesita Create 6.0.10+ y Create: Deep Dark 3.0+. Está traducido a 15 idiomas, con los términos que ya usan Create y Minecraft en cada uno.
 
 **Texturas:** son las de netherita de Create con colores del Deep Dark: azul marino de sculk, placas teal, metal plateado, correas marfil de la Ciudad Antigua y luces cian, con un **visor de vidrio translúcido** que deja ver la cara de quien lo lleva. Se generan al cargar el juego a partir de las texturas de Create que ya tienes instaladas; el mod no incluye ninguna copia del arte de Create. Tarda unos milisegundos una sola vez y no afecta el rendimiento al jugar. Los resource packs pueden reemplazarlas.
 
