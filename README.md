@@ -18,7 +18,7 @@ A small addon between [Create](https://github.com/Creators-of-Create/Create) and
 
 **[⬇ Download the latest release](https://github.com/SantiYami/EchoDivingGear/releases/latest)**
 
-<img src="docs/showcase.png" alt="The Echo diving suit on a player and a zombie, with the glass visor, and the full set bonus in the tooltip">
+<img src="docs/hero.png" width="760" alt="A player in the full Echo diving suit in a sculk room, with trimmed suits on armor stands behind">
 
 </div>
 
@@ -44,9 +44,13 @@ All three are made on a **smithing table**, the same way Deep Dark upgrades neth
 
 They keep the air, enchantments and name of the piece you upgrade.
 
+<p align="center"><img src="docs/recipe.png" width="420" alt="JEI: Echo Upgrade Smithing Template + Netherite Diving Helmet + Echo Ingot gives the Echo Diving Helmet"></p>
+
 ### 🪡 Armor trims
 
 Create turns off armor trims on its diving gear. The Echo pieces accept them on a smithing table, show them on the item icons (helmet and boots) and when worn, **including the backtank**, whose trim Create's own renderer would otherwise hide.
+
+<p align="center"><img src="docs/trims.png" width="760" alt="Four Echo diving suits with diamond, redstone, gold and amethyst trims"></p>
 
 ### 🛡 Full set bonus
 
@@ -54,13 +58,23 @@ Create's netherite diving set has no diving leggings: you wear regular netherite
 
 **Echo Diving Helmet + Echo Backtank + Echo Leggings + Echo Diving Boots** → Resistance and Strength, the same as Deep Dark's full Echo set. You can also mix them with Deep Dark's helmet, chestplate or boots. The three diving pieces describe the bonus in their tooltip summary (hold Shift).
 
-The level follows Deep Dark's `strong_armor` option: **II** by default, **I** if it's off. The same four pieces also give Create's lava immunity, because they are fire resistant.
+The level follows Deep Dark's `strong_armor` option: **II** by default, **I** if it's off. The same four pieces also give Create's lava immunity and lava vision, because they are fire resistant.
+
+<table align="center"><tr>
+<td><img src="docs/inventory.png" width="340" alt="Inventory with the full set on and the Resistance and Strength effects"></td>
+<td><img src="docs/tooltip.png" width="320" alt="Shift summary of the Echo Diving Helmet, with the full set bonus"></td>
+</tr><tr>
+<td><img src="docs/lava.png" width="340" alt="Clear vision inside lava with the full set"></td>
+<td><img src="docs/backtank.png" width="320" alt="The placed Echo Backtank charging from a Create motor, next to a netherite backtank"></td>
+</tr></table>
 
 ## 🎨 Textures
 
 The Echo gear is Create's netherite diving gear in Deep Dark colors, with each netherite color family getting its own: **sculk navy** for the dark body, **teal** plates, **cold silver** metal, **ancient-city ivory** straps and **glowing cyan** lights. The helmet gets a **cyan glass visor** that you can see the wearer's eyes and face through, and Create's big respirator becomes a small mouthpiece below them.
 
 These textures are **built when the game loads**, from the Create textures already in your game. This mod ships no copy of Create's art, only the recipe: the color swap and the visor. It takes a few milliseconds, once, and the result is ordinary textures, so it costs nothing while you play. They come from a built-in pack called *Echo Diving Gear textures*, at the bottom of the pack list, so resource packs can still retexture the Echo gear.
+
+<p align="center"><img src="docs/visor.png" width="360" alt="Close-up of the glass visor showing the wearer's eyes"></p>
 
 ## 📦 Installation
 
@@ -70,7 +84,7 @@ These textures are **built when the game loads**, from the Create textures alrea
 It adds new items, so it goes on **both the client and the server**.
 
 > [!NOTE]
-> Tested in a dev client and server with **Create 6.0.10**, **Create: Deep Dark 3.0.2** and **NeoForge 21.1.266**: recipes, the full set bonus, Create's lava immunity, the placed backtank, the textures and the glass visor on players and mobs, the first-person sleeve and the tooltips.
+> Tested in a dev client and server with **Create 6.0.10**, **Create: Deep Dark 3.0.2** and **NeoForge 21.1.266**: recipes, the full set bonus, Create's lava immunity, the placed backtank, the textures and the glass visor on players, mobs and armor stands, armor trims, JEI, the first-person sleeve and the tooltips. Screenshots are from that dev client.
 
 ## 🔧 How it works
 
