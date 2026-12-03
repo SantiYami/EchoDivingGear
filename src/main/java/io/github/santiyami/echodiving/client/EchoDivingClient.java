@@ -21,6 +21,7 @@ import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RenderArmEvent;
 import net.neoforged.neoforge.common.NeoForge;
 
@@ -37,6 +38,7 @@ public final class EchoDivingClient {
     public static void init(IEventBus modBus) {
         modBus.addListener(EchoDivingClient::clientSetup);
         modBus.addListener(EchoTexturePack::register);
+        modBus.addListener(EntityRenderersEvent.AddLayers.class, EchoBacktankTrimLayer::addToRenderers);
         NeoForge.EVENT_BUS.addListener(EchoDivingClient::clientTick);
         NeoForge.EVENT_BUS.addListener(EchoDivingClient::renderArm);
     }

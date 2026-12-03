@@ -202,6 +202,18 @@ public final class EchoTextures {
         img.setPixelRGBA(9, 10, pack(225, 255, 255, 150));
         img.setPixelRGBA(10, 10, pack(225, 255, 255, 150));
         img.setPixelRGBA(9, 11, pack(225, 255, 255, 70));
+
+        // Create also draws a 4x2 respirator on the outer (hat) layer, right over the eyes and nose (texture
+        // x 42..45, y 12..13). Shrink it to a 2x1 mouthpiece at mouth height so the face stays visible.
+        int mouthLeft = img.getPixelRGBA(43, 13);
+        int mouthRight = img.getPixelRGBA(44, 13);
+        for (int y = 12; y <= 13; y++) {
+            for (int x = 42; x <= 45; x++) {
+                img.setPixelRGBA(x, y, 0);
+            }
+        }
+        img.setPixelRGBA(43, 13, mouthLeft);
+        img.setPixelRGBA(44, 13, mouthRight);
     }
 
     /** The full id of the suit texture, used to render it translucent. */

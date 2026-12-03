@@ -44,6 +44,10 @@ All three are made on a **smithing table**, the same way Deep Dark upgrades neth
 
 They keep the air, enchantments and name of the piece you upgrade.
 
+### 🪡 Armor trims
+
+Create turns off armor trims on its diving gear. The Echo pieces accept them on a smithing table, show them on the item icons (helmet and boots) and when worn, **including the backtank**, whose trim Create's own renderer would otherwise hide.
+
 ### 🛡 Full set bonus
 
 Create's netherite diving set has no diving leggings: you wear regular netherite leggings. The Echo set follows the same rule:
@@ -54,7 +58,7 @@ The level follows Deep Dark's `strong_armor` option: **II** by default, **I** if
 
 ## 🎨 Textures
 
-The Echo gear is Create's netherite diving gear in Deep Dark colors, with each netherite color family getting its own: **sculk navy** for the dark body, **teal** plates, **cold silver** metal, **ancient-city ivory** straps and **glowing cyan** lights. The helmet gets a **cyan glass visor** at eye level that you can see the wearer's face through.
+The Echo gear is Create's netherite diving gear in Deep Dark colors, with each netherite color family getting its own: **sculk navy** for the dark body, **teal** plates, **cold silver** metal, **ancient-city ivory** straps and **glowing cyan** lights. The helmet gets a **cyan glass visor** that you can see the wearer's eyes and face through, and Create's big respirator becomes a small mouthpiece below them.
 
 These textures are **built when the game loads**, from the Create textures already in your game. This mod ships no copy of Create's art, only the recipe: the color swap and the visor. It takes a few milliseconds, once, and the result is ordinary textures, so it costs nothing while you play. They come from a built-in pack called *Echo Diving Gear textures*, at the bottom of the pack list, so resource packs can still retexture the Echo gear.
 
@@ -74,6 +78,7 @@ It adds new items, so it goes on **both the client and the server**.
 - The placed Echo Backtank joins Create's backtank block entity through NeoForge's `BlockEntityTypeAddBlocksEvent`, so it charges air like any backtank.
 - Two small mixins give the Echo Backtank its own cogs and shaft models and its own name when placed. Create only checks for "netherite or copper" in both places.
 - Armor is normally drawn in cutout mode: each pixel is solid or invisible. A third mixin draws only the Echo suit texture as translucent, so the visor can be glass. Every other pixel of the suit is fully opaque.
+- A render layer draws the armor trim on the worn Echo Backtank, which Create's layered armor renderer skips. Same approach as [Create: Backtank Trims](https://github.com/MoshiKiwi/Create-BacktankTrims) uses for the netherite backtank.
 - A short tick handler gives the full set bonus when Echo diving pieces are part of the set. Sets made only of Deep Dark's armor are left to Deep Dark.
 
 ## 🛠 Building
@@ -90,6 +95,7 @@ It adds new items, so it goes on **both the client and the server**.
 | **[Create](https://github.com/Creators-of-Create/Create)** by the [Creators of Create](https://github.com/Creators-of-Create) | The diving gear, its models and the code this addon builds on. |
 | **[Create: Deep Dark](https://www.curseforge.com/minecraft/mc-mods/create-deep-dark)** by robinfrt | The Echo armor, its material, the Echo Ingot and the upgrade template. |
 | **[Deep Diving Gear](https://github.com/Ace-Tonba/Deep-Diving-Gear)** by Ace-Tonba | The same idea for *Deeper and Darker*, which showed it could be done. |
+| **[Create: Backtank Trims](https://github.com/MoshiKiwi/Create-BacktankTrims)** by MoshiKiwi | The trick for drawing trims on Create's layered backtank. |
 
 ## 📄 License
 
@@ -105,6 +111,8 @@ It adds new items, so it goes on **both the client and the server**.
 **Qué añade:** casco de buceo, tanque y botas de buceo de eco. Se hacen en la **mesa de herrería**, igual que la armadura de eco: plantilla de mejora de eco + pieza de buceo de netherita + lingote de eco. Conservan todo lo de Create (respirar bajo el agua, inmunidad a la lava, aire presurizado, botas pesadas) y tienen las estadísticas de la armadura de eco.
 
 **Bono de set:** igual que con la netherita, que tampoco tiene pantalones de buceo. *Casco de buceo de eco + tanque de eco + pantalones de eco + botas de buceo de eco* dan **Resistencia y Fuerza**, como el set de eco completo de Deep Dark. También se pueden mezclar con el casco, la pechera o las botas de eco normales. El nivel sigue la opción `strong_armor` de Deep Dark (II por defecto).
+
+**Trims:** aceptan trims de armadura en la mesa de herrería y se ven en los íconos y puestos, también en el tanque.
 
 **Instalación:** pon el jar en `mods`. Añade items nuevos, así que va **en el cliente y en el servidor**. Necesita Create 6.0.10+ y Create: Deep Dark 3.0+.
 
