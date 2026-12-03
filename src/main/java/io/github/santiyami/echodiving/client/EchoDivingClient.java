@@ -36,6 +36,7 @@ public final class EchoDivingClient {
 
     public static void init(IEventBus modBus) {
         modBus.addListener(EchoDivingClient::clientSetup);
+        modBus.addListener(EchoTexturePack::register);
         NeoForge.EVENT_BUS.addListener(EchoDivingClient::clientTick);
         NeoForge.EVENT_BUS.addListener(EchoDivingClient::renderArm);
     }

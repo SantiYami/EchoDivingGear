@@ -18,7 +18,7 @@ A small addon between [Create](https://github.com/Creators-of-Create/Create) and
 
 **[⬇ Download the latest release](https://github.com/SantiYami/EchoDivingGear/releases/latest)**
 
-<img src="docs/showcase.png" alt="Echo diving suit from the front and the back, the placed Echo Backtank next to Create's netherite one, and the first-person sleeve">
+<img src="docs/showcase.png" alt="Echo diving suits next to the placed Echo and netherite backtanks, and close-ups of the glass visor on a player and a zombie">
 
 </div>
 
@@ -52,6 +52,12 @@ Create's netherite diving set has no diving leggings: you wear regular netherite
 
 The level follows Deep Dark's `strong_armor` option: **II** by default, **I** if it's off. The same four pieces also give Create's lava immunity, because they are fire resistant.
 
+## 🎨 Textures
+
+The Echo gear is Create's netherite diving gear in **sculk teal**: the red and orange details become glowing cyan, and the helmet gets a **cyan glass visor** you can see the wearer's face through.
+
+These textures are **built when the game loads**, from the Create textures already in your game. This mod ships no copy of Create's art, only the recipe: the color swap and the visor. It takes a few milliseconds, once, and the result is ordinary textures, so it costs nothing while you play. They come from a built-in pack called *Echo Diving Gear textures*, at the bottom of the pack list, so resource packs can still retexture the Echo gear.
+
 ## 📦 Installation
 
 1. NeoForge for Minecraft **1.21.1**, with [Create](https://modrinth.com/mod/create) 6.0.10 or newer and [Create: Deep Dark](https://www.curseforge.com/minecraft/mc-mods/create-deep-dark) 3.0 or newer.
@@ -60,13 +66,14 @@ The level follows Deep Dark's `strong_armor` option: **II** by default, **I** if
 It adds new items, so it goes on **both the client and the server**.
 
 > [!NOTE]
-> Tested in a dev client and server with **Create 6.0.10**, **Create: Deep Dark 3.0.2** and **NeoForge 21.1.266**: recipes, the full set bonus, Create's lava immunity, the placed backtank, the armor on mobs, the first-person sleeve and the tooltips.
+> Tested in a dev client and server with **Create 6.0.10**, **Create: Deep Dark 3.0.2** and **NeoForge 21.1.266**: recipes, the full set bonus, Create's lava immunity, the placed backtank, the textures and the glass visor on players and mobs, the first-person sleeve and the tooltips.
 
 ## 🔧 How it works
 
 - The items are Create's own `DivingHelmetItem`, `BacktankItem` and `DivingBootsItem`, built with Deep Dark's `echo_armor` material. That way every diving feature, and the Echo stats, come from the original mods.
 - The placed Echo Backtank joins Create's backtank block entity through NeoForge's `BlockEntityTypeAddBlocksEvent`, so it charges air like any backtank.
-- Two small mixins: one gives the Echo Backtank its own cogs and shaft models, the other gives the placed block its own name. Create only checks for "netherite or copper" in both places.
+- Two small mixins give the Echo Backtank its own cogs and shaft models and its own name when placed. Create only checks for "netherite or copper" in both places.
+- Armor is normally drawn in cutout mode: each pixel is solid or invisible. A third mixin draws only the Echo suit texture as translucent, so the visor can be glass. Every other pixel of the suit is fully opaque.
 - A short tick handler gives the full set bonus when Echo diving pieces are part of the set. Sets made only of Deep Dark's armor are left to Deep Dark.
 
 ## 🛠 Building
@@ -86,7 +93,7 @@ It adds new items, so it goes on **both the client and the server**.
 
 ## 📄 License
 
-[MIT](LICENSE). The textures are original pixel art made for this mod. The 3D models of the placed backtank come from Create at runtime, as parent models; they are not copied here. Echo Diving Gear does not include or redistribute Create or Create: Deep Dark. Not affiliated with their authors, Mojang Studios or Microsoft.
+[MIT](LICENSE). Create's textures and models are used from your own Create install while the game runs: the textures are recolored in memory and the models are referenced as parents. None of them are copied into this repository or the jar. Echo Diving Gear does not include or redistribute Create or Create: Deep Dark. Not affiliated with their authors, Mojang Studios or Microsoft.
 
 ---
 
@@ -101,6 +108,6 @@ It adds new items, so it goes on **both the client and the server**.
 
 **Instalación:** pon el jar en `mods`. Añade items nuevos, así que va **en el cliente y en el servidor**. Necesita Create 6.0.10+ y Create: Deep Dark 3.0+.
 
-**Texturas:** son pixel art original hecho para este mod.
+**Texturas:** son las de netherita de Create en teal de sculk, con detalles cian y un **visor de vidrio translúcido** que deja ver la cara de quien lo lleva. Se generan al cargar el juego a partir de las texturas de Create que ya tienes instaladas; el mod no incluye ninguna copia del arte de Create. Tarda unos milisegundos una sola vez y no afecta el rendimiento al jugar. Los resource packs pueden reemplazarlas.
 
 </details>

@@ -20,6 +20,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-This license covers the code, data and textures in this repository. The textures
-are original pixel art. Echo Diving Gear does not include or redistribute Create
-or Create: Deep Dark, which are covered by their own licenses.
+This license covers the code and data in this repository. Echo Diving Gear does
+not include or redistribute Create or Create: Deep Dark, which are covered by
+their own licenses. Its textures are generated at runtime from the Create
+textures installed in the player's game; no Create asset is included here.
