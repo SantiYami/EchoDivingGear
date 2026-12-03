@@ -18,7 +18,7 @@ A small addon between [Create](https://github.com/Creators-of-Create/Create) and
 
 **[⬇ Download the latest release](https://github.com/SantiYami/EchoDivingGear/releases/latest)**
 
-<img src="docs/showcase.png" alt="Echo diving suits next to the placed Echo and netherite backtanks, and close-ups of the glass visor on a player and a zombie">
+<img src="docs/showcase.png" alt="The Echo diving suit on a player and a zombie, with the glass visor, and the full set bonus in the tooltip">
 
 </div>
 
@@ -48,13 +48,13 @@ They keep the air, enchantments and name of the piece you upgrade.
 
 Create's netherite diving set has no diving leggings: you wear regular netherite leggings. The Echo set follows the same rule:
 
-**Echo Diving Helmet + Echo Backtank + Echo Leggings + Echo Diving Boots** → Resistance and Strength, the same as Deep Dark's full Echo set. You can also mix them with Deep Dark's helmet, chestplate or boots.
+**Echo Diving Helmet + Echo Backtank + Echo Leggings + Echo Diving Boots** → Resistance and Strength, the same as Deep Dark's full Echo set. You can also mix them with Deep Dark's helmet, chestplate or boots. The three diving pieces show the bonus in their tooltip, like Deep Dark's armor does.
 
 The level follows Deep Dark's `strong_armor` option: **II** by default, **I** if it's off. The same four pieces also give Create's lava immunity, because they are fire resistant.
 
 ## 🎨 Textures
 
-The Echo gear is Create's netherite diving gear in **sculk teal**: the red and orange details become glowing cyan, and the helmet gets a **cyan glass visor** you can see the wearer's face through.
+The Echo gear is Create's netherite diving gear in Deep Dark colors, with each netherite color family getting its own: **sculk navy** for the dark body, **teal** plates, **cold silver** metal, **ancient-city ivory** straps and **glowing cyan** lights. The helmet gets a **cyan glass visor** at eye level that you can see the wearer's face through.
 
 These textures are **built when the game loads**, from the Create textures already in your game. This mod ships no copy of Create's art, only the recipe: the color swap and the visor. It takes a few milliseconds, once, and the result is ordinary textures, so it costs nothing while you play. They come from a built-in pack called *Echo Diving Gear textures*, at the bottom of the pack list, so resource packs can still retexture the Echo gear.
 
@@ -108,6 +108,6 @@ It adds new items, so it goes on **both the client and the server**.
 
 **Instalación:** pon el jar en `mods`. Añade items nuevos, así que va **en el cliente y en el servidor**. Necesita Create 6.0.10+ y Create: Deep Dark 3.0+.
 
-**Texturas:** son las de netherita de Create en teal de sculk, con detalles cian y un **visor de vidrio translúcido** que deja ver la cara de quien lo lleva. Se generan al cargar el juego a partir de las texturas de Create que ya tienes instaladas; el mod no incluye ninguna copia del arte de Create. Tarda unos milisegundos una sola vez y no afecta el rendimiento al jugar. Los resource packs pueden reemplazarlas.
+**Texturas:** son las de netherita de Create con colores del Deep Dark: azul marino de sculk, placas teal, metal plateado, correas marfil de la Ciudad Antigua y luces cian, con un **visor de vidrio translúcido** que deja ver la cara de quien lo lleva. Se generan al cargar el juego a partir de las texturas de Create que ya tienes instaladas; el mod no incluye ninguna copia del arte de Create. Tarda unos milisegundos una sola vez y no afecta el rendimiento al jugar. Los resource packs pueden reemplazarlas.
 
 </details>

@@ -30,7 +30,7 @@ public final class EchoSetBonus {
         if (entity.tickCount % CHECK_INTERVAL != 0 || !wearsFullEchoSetWithDivingGear(entity)) {
             return;
         }
-        int amplifier = strongArmor() ? 1 : 0;
+        int amplifier = amplifier();
         entity.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, EFFECT_DURATION, amplifier, false, false));
         entity.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, EFFECT_DURATION, amplifier, false, false));
     }
@@ -53,12 +53,12 @@ public final class EchoSetBonus {
         return stack.is(a) || stack.is(b);
     }
 
-    /** Deep Dark's "strong_armor" option: level II effects when true (its default), level I when false. */
-    private static boolean strongArmor() {
+    /** Deep Dark's "strong_armor" option: level II effects (amplifier 1) when true, its default; level I when false. */
+    public static int amplifier() {
         try {
-            return ConfigConfiguration.STRONG_ARMOR.get();
+            return ConfigConfiguration.STRONG_ARMOR.get() ? 1 : 0;
         } catch (IllegalStateException notLoadedYet) {
-            return true;
+            return 1;
         }
     }
 }

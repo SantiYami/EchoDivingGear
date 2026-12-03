@@ -1,10 +1,10 @@
 {
+  "tooltip.echodiving.full_set": "Con el set completo:",
+  "tooltip.echodiving.infinite": "(infinito)",
   "item.echodiving.echo_diving_helmet": "Casco de buceo de eco",
   "item.echodiving.echo_diving_helmet.tooltip.summary": "Mejora de _eco_ del _casco de buceo de netherita_. Cuenta como _casco de eco_ para el bono de set completo.",
   "item.echodiving.echo_diving_helmet.tooltip.condition1": "Al llevarlo puesto (set completo)",
   "item.echodiving.echo_diving_helmet.tooltip.behaviour1": "Da inmunidad al _fuego_ y la _lava_, gastando poco a poco la _presión de aire_ del tanque. También da _mejor visión_ en la lava.",
-  "item.echodiving.echo_diving_helmet.tooltip.condition2": "Set de eco completo",
-  "item.echodiving.echo_diving_helmet.tooltip.behaviour2": "Con _pantalones de eco_ y piezas de eco en el resto de ranuras, da _Resistencia_ y _Fuerza_.",
   "item.echodiving.echo_backtank": "Tanque de eco",
   "block.echodiving.echo_backtank": "Tanque de eco",
   "item.echodiving.echo_backtank_placeable": "Tanque de eco colocable",
