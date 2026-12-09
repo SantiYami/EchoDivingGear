@@ -10,6 +10,7 @@ import com.simibubi.create.content.equipment.armor.BacktankItem;
 import com.simibubi.create.content.equipment.armor.DivingBootsItem;
 import com.simibubi.create.content.equipment.armor.DivingHelmetItem;
 import io.github.santiyami.echodiving.client.EchoDivingClient;
+import io.github.santiyami.echodiving.compat.EchoSpear;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -23,6 +24,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.loading.FMLEnvironment;
@@ -33,6 +35,7 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import org.jetbrains.annotations.Nullable;
 import org.slf4j.Logger;
 
 /**
@@ -79,7 +82,18 @@ public class EchoDiving {
             () -> new DivingBootsItem(ECHO_MATERIAL, new Item.Properties().fireResistant()
                     .durability(ArmorItem.Type.BOOTS.getDurability(DURABILITY_MULTIPLIER)), ARMOR_TEXTURE));
 
+    /**
+     * The Echo Spear, only registered when VanillaBackport (which backports the spears) is installed; null otherwise.
+     * Typed as a plain Item so this class never loads VanillaBackport's classes.
+     */
+    @Nullable
+    public static DeferredItem<Item> ECHO_SPEAR;
+
     public EchoDiving(IEventBus modBus) {
+        if (ModList.get().isLoaded("vanillabackport")) {
+            ECHO_SPEAR = EchoSpear.register(ITEMS);
+            NeoForge.EVENT_BUS.addListener(EchoSpear::onIncomingDamage);
+        }
         BLOCKS.register(modBus);
         ITEMS.register(modBus);
         modBus.addListener(EchoDiving::addToBacktankBlockEntity);
@@ -102,7 +116,8 @@ public class EchoDiving {
 
     private static void commonSetup(FMLCommonSetupEvent event) {
         BlockStressValues.IMPACTS.register(ECHO_BACKTANK_BLOCK.get(), () -> BACKTANK_STRESS_IMPACT);
-        LOGGER.info("Echo Diving Gear loaded: echo diving helmet, backtank and boots registered");
+        LOGGER.info("Echo Diving Gear loaded: echo diving helmet, backtank and boots registered{}",
+                ECHO_SPEAR != null ? ", plus the echo spear (VanillaBackport found)" : "");
     }
 
     private static void addToCreativeTabs(BuildCreativeModeTabContentsEvent event) {
@@ -114,6 +129,9 @@ public class EchoDiving {
             fullTank.set(AllDataComponents.BACKTANK_AIR, BacktankUtil.maxAirWithoutEnchants());
             event.accept(fullTank);
             event.accept(ECHO_DIVING_BOOTS.get());
+            if (ECHO_SPEAR != null) {
+                event.accept(ECHO_SPEAR.get());
+            }
         }
     }
 }

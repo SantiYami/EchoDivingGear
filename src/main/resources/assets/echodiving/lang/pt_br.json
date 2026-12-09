@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Quando equipado",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Quem as usa _afunda_ mais _rápido_ em líquidos e pode _andar_ e _pular_ debaixo d'água. Também deixa de ser levado pelas _esteiras_ _mecânicas_.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Conjunto de Eco completo",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Com _Calças de Eco_ e peças de Eco em todos os outros espaços, concede _Resistência_ e _Força_ (infinito)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Com _Calças de Eco_ e peças de Eco em todos os outros espaços, concede _Resistência_ e _Força_ (infinito).",
+  "item.echodiving.echo_spear": "Lança de Eco",
+  "item.echodiving.echo_spear.tooltip.summary": "Uma melhoria de _Eco_ da _Lança de Netherita_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "Ao acertar um alvo",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Aplica _Fraqueza_ e _Escuridão_ por 5 segundos, como a _Espada de Eco_."
 }

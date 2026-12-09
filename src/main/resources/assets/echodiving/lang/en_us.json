@@ -20,5 +20,9 @@
   "item.echodiving.echo_backtank.tooltip.condition3": "Full Echo set",
   "item.echodiving.echo_backtank.tooltip.behaviour3": "With _Echo Leggings_ and Echo pieces in every other slot, grants _Resistance_ and _Strength_ (infinite).",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Full Echo set",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "With _Echo Leggings_ and Echo pieces in every other slot, grants _Resistance_ and _Strength_ (infinite)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "With _Echo Leggings_ and Echo pieces in every other slot, grants _Resistance_ and _Strength_ (infinite).",
+  "item.echodiving.echo_spear": "Echo Spear",
+  "item.echodiving.echo_spear.tooltip.summary": "An _Echo_ upgrade of the _Netherite Spear_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "When hitting a target",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Inflicts _Weakness_ and _Darkness_ for 5 seconds, like the _Echo Sword_."
 }

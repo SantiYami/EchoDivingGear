@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "着用時",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "着用者は液体の中で_速く_ _沈み_、水中を_歩いたり_ _ジャンプ_したりできる。_メカニカル_ _ベルト_にも流されなくなる。",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "残響のフルセット",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "_残響のレギンス_を履き、残りの部位も残響の装備にすると、_耐性_と_攻撃力上昇_を得る（無期限）。"
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "_残響のレギンス_を履き、残りの部位も残響の装備にすると、_耐性_と_攻撃力上昇_を得る（無期限）。",
+  "item.echodiving.echo_spear": "残響の槍",
+  "item.echodiving.echo_spear.tooltip.summary": "_ネザライトの槍_を_残響_で強化したもの。",
+  "item.echodiving.echo_spear.tooltip.condition1": "対象に命中したとき",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "_残響の剣_と同じく、5 秒間の_弱体化_と_暗闇_を与える。"
 }

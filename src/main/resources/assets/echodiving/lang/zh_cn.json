@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "穿戴时",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "穿戴者在液体中_下沉_得_更快_，并能在水下_行走_和_跳跃_。也不再受_动力_ _传送带_影响。",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "全套回响装备",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "搭配_回响护腿_，其余栏位也穿戴回响装备时，获得_抗性提升_和_力量_（无限）。"
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "搭配_回响护腿_，其余栏位也穿戴回响装备时，获得_抗性提升_和_力量_（无限）。",
+  "item.echodiving.echo_spear": "回响矛",
+  "item.echodiving.echo_spear.tooltip.summary": "_下界合金矛_的_回响_升级版。",
+  "item.echodiving.echo_spear.tooltip.condition1": "击中目标时",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "施加 5 秒的_虚弱_和_黑暗_，与_回响剑_相同。"
 }

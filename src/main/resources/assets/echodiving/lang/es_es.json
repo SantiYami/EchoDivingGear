@@ -20,5 +20,9 @@
   "item.echodiving.echo_backtank.tooltip.condition3": "Set de eco completo",
   "item.echodiving.echo_backtank.tooltip.behaviour3": "Con _pantalones de eco_ y piezas de eco en el resto de ranuras, da _Resistencia_ y _Fuerza_ (infinito).",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Set de eco completo",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Con _pantalones de eco_ y piezas de eco en el resto de ranuras, da _Resistencia_ y _Fuerza_ (infinito)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Con _pantalones de eco_ y piezas de eco en el resto de ranuras, da _Resistencia_ y _Fuerza_ (infinito).",
+  "item.echodiving.echo_spear": "Lanza de eco",
+  "item.echodiving.echo_spear.tooltip.summary": "Mejora de _eco_ de la _lanza de netherita_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "Al golpear a un objetivo",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Le aplica _Debilidad_ y _Oscuridad_ por 5 segundos, igual que la _espada de eco_."
 }

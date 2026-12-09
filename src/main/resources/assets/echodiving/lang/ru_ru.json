@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Когда надето",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Владелец _быстрее_ _тонет_ в жидкостях и может _ходить_ и _прыгать_ под водой. Кроме того, его больше не тянут _механические_ _ремни_.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Полный комплект эха",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "С _Поножи эха_ и предметами эха в остальных слотах даёт _Сопротивление_ и _Силу_ (бесконечно)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "С _Поножи эха_ и предметами эха в остальных слотах даёт _Сопротивление_ и _Силу_ (бесконечно).",
+  "item.echodiving.echo_spear": "Копьё эха",
+  "item.echodiving.echo_spear.tooltip.summary": "Улучшение _эха_ для _Незеритового копья_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "При ударе по цели",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Накладывает _Слабость_ и _Тьму_ на 5 секунд, как _Меч эха_."
 }

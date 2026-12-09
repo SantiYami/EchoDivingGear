@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Gdy założone",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Noszący _szybciej_ _tonie_ w cieczach i może _chodzić_ oraz _skakać_ pod wodą. Nie przesuwają go też _mechaniczne_ _taśmy_.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Pełny zestaw echa",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Z _echowe nogawice_ i echowymi częściami w pozostałych miejscach daje _Odporność_ i _Siłę_ (bez końca)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Z _echowe nogawice_ i echowymi częściami w pozostałych miejscach daje _Odporność_ i _Siłę_ (bez końca).",
+  "item.echodiving.echo_spear": "Echowa włócznia",
+  "item.echodiving.echo_spear.tooltip.summary": "Ulepszenie _echa_ dla _netherytowej włóczni_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "Przy trafieniu celu",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Nakłada _Osłabienie_ i _Ciemność_ na 5 sekund, jak _Echowy miecz_."
 }

@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Une fois porté",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Le porteur _coule_ plus _vite_ dans les liquides et peut _marcher_ et _sauter_ sous l'eau. Il n'est plus entraîné par les _tapis_ _mécaniques_.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Ensemble d'écho complet",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Avec des _Jambières d'écho_ et des pièces d'écho dans tous les autres emplacements, donne _Résistance_ et _Force_ (infini)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Avec des _Jambières d'écho_ et des pièces d'écho dans tous les autres emplacements, donne _Résistance_ et _Force_ (infini).",
+  "item.echodiving.echo_spear": "Lance d'écho",
+  "item.echodiving.echo_spear.tooltip.summary": "Une amélioration en _écho_ de la _Lance en Netherite_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "En frappant une cible",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Inflige _Faiblesse_ et _Obscurité_ pendant 5 secondes, comme l'_Épée d'écho_."
 }

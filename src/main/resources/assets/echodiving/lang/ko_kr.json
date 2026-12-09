@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "착용 시",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "착용자는 액체에서 _더 빨리_ _가라앉고_, 물속에서 _걷고_ _점프할_ 수 있습니다. 또한 _기계식_ _벨트_에 더 이상 밀리지 않습니다.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "메아리 풀 세트",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "_메아리 각반_과 나머지 부위도 메아리 장비로 착용하면 _저항_과 _힘_을 얻습니다 (무한)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "_메아리 각반_과 나머지 부위도 메아리 장비로 착용하면 _저항_과 _힘_을 얻습니다 (무한).",
+  "item.echodiving.echo_spear": "메아리 창",
+  "item.echodiving.echo_spear.tooltip.summary": "_네더라이트 창_의 _메아리_ 강화판입니다.",
+  "item.echodiving.echo_spear.tooltip.condition1": "대상을 공격할 때",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "_메아리 검_처럼 5초 동안 _나약함_과 _어둠_을 겁니다."
 }

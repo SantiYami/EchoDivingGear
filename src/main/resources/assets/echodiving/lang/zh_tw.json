@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "穿戴時",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "穿戴者在液體中_下沉_得_更快_，並能在水下_行走_和_跳躍_。也不再受_機械_ _輸送帶_影響。",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "全套回聲裝備",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "搭配_回聲護腿_，其餘欄位也穿戴回聲裝備時，獲得_抗性_和_力量_（無限）。"
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "搭配_回聲護腿_，其餘欄位也穿戴回聲裝備時，獲得_抗性_和_力量_（無限）。",
+  "item.echodiving.echo_spear": "回聲矛",
+  "item.echodiving.echo_spear.tooltip.summary": "_獄髓矛_的_回聲_升級版。",
+  "item.echodiving.echo_spear.tooltip.condition1": "擊中目標時",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "施加 5 秒的_虛弱_與_黑暗_，與_回聲劍_相同。"
 }

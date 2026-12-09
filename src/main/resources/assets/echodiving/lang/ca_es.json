@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Quan es porta",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Qui les porta _s'enfonsa_ més _ràpid_ als líquids i pot _caminar_ i _saltar_ sota l'aigua. A més, ja no l'arrosseguen les _cintes_ _mecàniques_.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Conjunt d'eco complet",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Amb _Gamberes d'eco_ i peces d'eco a la resta de ranures, dona _Resistència_ i _Força_ (infinit)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Amb _Gamberes d'eco_ i peces d'eco a la resta de ranures, dona _Resistència_ i _Força_ (infinit).",
+  "item.echodiving.echo_spear": "Llança d'eco",
+  "item.echodiving.echo_spear.tooltip.summary": "Una millora d'_eco_ de la _Llança de netherita_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "En colpejar un objectiu",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Aplica _Debilitat_ i _Foscor_ durant 5 segons, com l'_Espasa d'eco_."
 }

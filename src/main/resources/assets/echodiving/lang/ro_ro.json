@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Când este purtat",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Purtătorul se _scufundă_ mai _repede_ în lichide și poate _merge_ și _sări_ sub apă. Nu mai este purtat nici de _benzile_ _mecanice_.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Set de ecou complet",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Cu _Jambiere de ecou_ și piese de ecou în toate celelalte sloturi, oferă _Rezistență_ și _Putere_ (infinit)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Cu _Jambiere de ecou_ și piese de ecou în toate celelalte sloturi, oferă _Rezistență_ și _Putere_ (infinit).",
+  "item.echodiving.echo_spear": "Suliță de ecou",
+  "item.echodiving.echo_spear.tooltip.summary": "O îmbunătățire de _ecou_ a _Suliței din netherit_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "Când lovește o țintă",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Aplică _Slăbiciune_ și _Întuneric_ timp de 5 secunde, ca _Sabia de ecou_."
 }

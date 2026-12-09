@@ -38,6 +38,7 @@ dependencies {
     compileOnly "net.createmod.ponder:ponder-neoforge:${ponder_version}"
     compileOnly "com.tterrag.registrate:Registrate:${registrate_version}"
     compileOnly "maven.modrinth:create-deep-dark:${deep_dark_version_id}"
+    compileOnly "maven.modrinth:vanillabackport:${vanillabackport_version_id}"
 
     // Test against real mod jars: ./gradlew runClient -PextraMods=<folder with Create and Create: Deep Dark>
     if (project.hasProperty('extraMods')) {

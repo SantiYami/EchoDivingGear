@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Quando indossato",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Chi li indossa _affonda_ più _velocemente_ nei liquidi e può _camminare_ e _saltare_ sott'acqua. Inoltre non viene più trascinato dai _nastri_ _meccanici_.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Set d'eco completo",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Con i _Gambali d'eco_ e pezzi d'eco in tutti gli altri slot, dà _Resistenza_ e _Forza_ (infinite)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Con i _Gambali d'eco_ e pezzi d'eco in tutti gli altri slot, dà _Resistenza_ e _Forza_ (infinite).",
+  "item.echodiving.echo_spear": "Lancia d'eco",
+  "item.echodiving.echo_spear.tooltip.summary": "Un potenziamento d'_eco_ della _Lancia di netherite_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "Quando colpisce un bersaglio",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Infligge _Debolezza_ e _Oscurità_ per 5 secondi, come la _Spada d'eco_."
 }

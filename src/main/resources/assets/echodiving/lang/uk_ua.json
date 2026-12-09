@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Коли вдягнено",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Власник _швидше_ _тоне_ в рідинах і може _ходити_ та _стрибати_ під водою. Крім того, його більше не тягнуть _механічні_ _паси_.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Повний комплект відлуння",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "З _Поножі відлуння_ і предметами відлуння в інших слотах дає _Опір_ і _Силу_ (нескінченно)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "З _Поножі відлуння_ і предметами відлуння в інших слотах дає _Опір_ і _Силу_ (нескінченно).",
+  "item.echodiving.echo_spear": "Спис відлуння",
+  "item.echodiving.echo_spear.tooltip.summary": "Покращення _відлуння_ для _незеритового списа_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "При ударі по цілі",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Накладає _Слабкість_ і _Темряву_ на 5 секунд, як _Меч відлуння_."
 }

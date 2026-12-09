@@ -20,5 +20,9 @@
   "item.echodiving.echo_diving_boots.tooltip.condition1": "Wenn getragen",
   "item.echodiving.echo_diving_boots.tooltip.behaviour1": "Der Träger _sinkt_ in Flüssigkeiten _schneller_ und kann unter Wasser _gehen_ und _springen_. Außerdem wird er nicht mehr von _Mechanischen_ _Riemen_ bewegt.",
   "item.echodiving.echo_diving_boots.tooltip.condition2": "Volles Echo-Set",
-  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Mit _Echo-Beinschutz_ und Echo-Teilen in allen anderen Plätzen erhältst du _Resistenz_ und _Stärke_ (unendlich)."
+  "item.echodiving.echo_diving_boots.tooltip.behaviour2": "Mit _Echo-Beinschutz_ und Echo-Teilen in allen anderen Plätzen erhältst du _Resistenz_ und _Stärke_ (unendlich).",
+  "item.echodiving.echo_spear": "Echo-Speer",
+  "item.echodiving.echo_spear.tooltip.summary": "Eine _Echo_-Verbesserung des _Netheritspeers_.",
+  "item.echodiving.echo_spear.tooltip.condition1": "Beim Treffen eines Ziels",
+  "item.echodiving.echo_spear.tooltip.behaviour1": "Verursacht 5 Sekunden lang _Schwäche_ und _Dunkelheit_, wie das _Echo-Schwert_."
 }

@@ -14,66 +14,90 @@ import java.nio.file.Path;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.function.Consumer;
+import java.util.function.UnaryOperator;
 
 /**
- * Builds the Echo diving textures from Create's netherite diving textures, read from Create's own jar.
- * Create's art is not redistributed: this mod only ships the recipe (a palette swap by color family plus a glass visor).
+ * Builds the Echo diving textures from Create's netherite diving textures, read from Create's own jar, and the Echo
+ * Spear's from VanillaBackport's netherite spear when that mod is installed.
+ * No art from other mods is redistributed: this mod only ships the recipes (palette swaps plus a few original details).
  * It runs once per game session, when resources load, and takes a few milliseconds.
  */
 public final class EchoTextures {
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final String CREATE = "assets/create/textures/";
+    private static final String VANILLA_BACKPORT = "assets/minecraft/textures/";
 
     /** Our texture path (inside assets/echodiving/) -> how to build it. */
     private static final Map<String, Recipe> RECIPES = new LinkedHashMap<>();
 
     static {
-        RECIPES.put("textures/block/echo_backtank.png", new Recipe("block/netherite_backtank.png", img -> {}));
-        RECIPES.put("textures/item/echo_diving_helmet.png", new Recipe("item/netherite_diving_helmet.png", img -> {}));
-        RECIPES.put("textures/item/echo_diving_boots.png", new Recipe("item/netherite_diving_boots.png", img -> {}));
-        RECIPES.put("textures/models/armor/echo_diving_layer_1.png", new Recipe("models/armor/netherite_diving_layer_1.png", EchoTextures::glassVisor));
-        RECIPES.put("textures/models/armor/echo_diving_layer_2.png", new Recipe("models/armor/netherite_diving_layer_2.png", img -> {}));
-        RECIPES.put("textures/models/armor/echo_diving_arm.png", new Recipe("models/armor/netherite_diving_arm.png", img -> {}));
+        RECIPES.put("textures/block/echo_backtank.png", create("block/netherite_backtank.png", false, img -> {}));
+        RECIPES.put("textures/item/echo_diving_helmet.png", create("item/netherite_diving_helmet.png", false, img -> {}));
+        RECIPES.put("textures/item/echo_diving_boots.png", create("item/netherite_diving_boots.png", true, img -> {}));
+        RECIPES.put("textures/models/armor/echo_diving_layer_1.png", create("models/armor/netherite_diving_layer_1.png", false, EchoTextures::glassVisor));
+        RECIPES.put("textures/models/armor/echo_diving_layer_2.png", create("models/armor/netherite_diving_layer_2.png", false, img -> {}));
+        RECIPES.put("textures/models/armor/echo_diving_arm.png", create("models/armor/netherite_diving_arm.png", false, img -> {}));
+        // The Echo Spear exists only with VanillaBackport, whose netherite spear it is built from.
+        RECIPES.put("textures/item/echo_spear.png", new Recipe("vanillabackport", VANILLA_BACKPORT + "item/netherite_spear.png",
+                img -> EchoSpearTextures.build(img, false), EchoSpearTextures.MCMETA));
+        RECIPES.put("textures/item/echo_spear_in_hand.png", new Recipe("vanillabackport", VANILLA_BACKPORT + "item/netherite_spear_in_hand.png",
+                img -> EchoSpearTextures.build(img, true), EchoSpearTextures.MCMETA));
     }
 
     private static Map<String, byte[]> cache;
 
     private EchoTextures() {}
 
-    public static Iterable<String> paths() {
-        return RECIPES.keySet();
+    /** Every file this mod builds: the textures, plus .mcmeta files for the animated ones. */
+    public static synchronized Iterable<String> paths() {
+        return built().keySet();
     }
 
-    /** PNG bytes for one of our texture paths, or null if it could not be built. */
+    /** The bytes of one of our generated files, or null if it could not be built. */
     public static synchronized byte[] get(String path) {
+        return built().get(path);
+    }
+
+    private static Map<String, byte[]> built() {
         if (cache == null) {
             cache = buildAll();
         }
-        return cache.get(path);
+        return cache;
+    }
+
+    private static Recipe create(String source, boolean boots, Consumer<NativeImage> details) {
+        return new Recipe("create", CREATE + source, img -> {
+            recolor(img, boots);
+            details.accept(img);
+            return img;
+        }, null);
     }
 
     private static Map<String, byte[]> buildAll() {
         long start = System.nanoTime();
         Map<String, byte[]> out = new LinkedHashMap<>();
-        IModFileInfo create = ModList.get().getModFileById("create");
-        if (create == null) {
-            LOGGER.error("Echo Diving Gear: Create is not loaded, the echo diving textures cannot be built");
-            return out;
-        }
         for (Map.Entry<String, Recipe> entry : RECIPES.entrySet()) {
             Recipe recipe = entry.getValue();
-            Path source = create.getFile().findResource(CREATE + recipe.source());
+            IModFileInfo mod = ModList.get().getModFileById(recipe.modId());
+            if (mod == null) {
+                if (recipe.modId().equals("create")) {
+                    LOGGER.error("Echo Diving Gear: Create is not loaded, {} cannot be built", entry.getKey());
+                }
+                continue; // optional mods (VanillaBackport) simply skip their textures
+            }
+            Path source = mod.getFile().findResource(recipe.source());
             try (InputStream in = Files.newInputStream(source);
-                 NativeImage img = NativeImage.read(NativeImage.Format.RGBA, in)) {
-                recolor(img, entry.getKey().endsWith("echo_diving_boots.png"));
-                recipe.details().accept(img);
-                out.put(entry.getKey(), img.asByteArray());
+                 NativeImage img = NativeImage.read(NativeImage.Format.RGBA, in);
+                 NativeImage result = recipe.build().apply(img)) {
+                out.put(entry.getKey(), result.asByteArray());
+                if (recipe.mcmeta() != null) {
+                    out.put(entry.getKey() + ".mcmeta", recipe.mcmeta());
+                }
             } catch (IOException | RuntimeException e) {
-                LOGGER.error("Echo Diving Gear: could not build {} from Create's {}", entry.getKey(), recipe.source(), e);
+                LOGGER.error("Echo Diving Gear: could not build {} from {}'s {}", entry.getKey(), recipe.modId(), recipe.source(), e);
             }
         }
-        LOGGER.info("Echo Diving Gear: built {} echo textures from Create's netherite diving gear in {} ms",
-                out.size(), (System.nanoTime() - start) / 1_000_000);
+        LOGGER.info("Echo Diving Gear: built {} echo textures in {} ms", out.size(), (System.nanoTime() - start) / 1_000_000);
         return out;
     }
 
@@ -219,5 +243,9 @@ public final class EchoTextures {
     /** The full id of the suit texture, used to render it translucent. */
     public static final net.minecraft.resources.ResourceLocation SUIT_TEXTURE = EchoDiving.id("textures/models/armor/echo_diving_layer_1.png");
 
-    private record Recipe(String source, Consumer<NativeImage> details) {}
+    /**
+     * @param build  turns the source image into ours; may return the same image or a new one
+     * @param mcmeta animation metadata to serve next to the texture, or null
+     */
+    private record Recipe(String modId, String source, UnaryOperator<NativeImage> build, byte[] mcmeta) {}
 }
